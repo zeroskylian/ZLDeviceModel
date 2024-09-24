@@ -4,7 +4,6 @@
 //
 //  Created by lianxinbo on 2019/3/28.
 //  Copyright © 2019 lianxinbo. All rights reserved.
-//  https://www.theiphonewiki.com/wiki/Models
 //  https://theapplewiki.com/wiki/Models
 
 import UIKit
@@ -61,6 +60,11 @@ public struct ZLDeviceModel {
         case iPhone15Plus          = "iPhone 15 Plus"
         case iPhone15Pro           = "iPhone 15 Pro"
         case iPhone15ProMax        = "iPhone 15 Pro Max"
+        
+        case iPhone16              = "iPhone 16"
+        case iPhone16Plus          = "iPhone 16 Plus"
+        case iPhone16Pro           = "iPhone 16 Pro"
+        case iPhone16ProMax        = "iPhone 16 Pro Max"
         
         case iPad1                 = "iPad 1"
         case iPad2                 = "iPad 2"
@@ -228,6 +232,11 @@ public struct ZLDeviceModel {
             "iPhone15,5"       : .iPhone15Plus,
             "iPhone16,1"       : .iPhone15Pro,
             "iPhone16,2"       : .iPhone15ProMax,
+            
+            "iPhone17,3"       : .iPhone16,
+            "iPhone17,4"       : .iPhone16Plus,
+            "iPhone17,1"       : .iPhone16Pro,
+            "iPhone17,2"       : .iPhone16ProMax,
             
             "i386"             : .simulator,
             "x86_64"           : .simulator,
@@ -430,7 +439,8 @@ public extension ZLDeviceModel.DeviceModel {
                 .iPhone12mini, .iPhone12, .iPhone12Pro, .iPhone12ProMax,
                 .iPhone13mini, .iPhone13, .iPhone13Pro, .iPhone13ProMax,
                 .iPhone14, .iPhone14Plus, .iPhone14Pro, .iPhone14ProMax,
-                .iPhone15, .iPhone15Plus, .iPhone15Pro, .iPhone15ProMax:
+                .iPhone15, .iPhone15Plus, .iPhone15Pro, .iPhone15ProMax,
+                .iPhone16, .iPhone16Plus, .iPhone16Pro, .iPhone16ProMax:
             return true
         case .iPadPro12Dot9Inch3Gen, .iPadPro12Dot9Inch4Gen, .iPadPro12Dot9Inch5Gen, .iPadPro12Dot9Inch6Gen:
             return true
