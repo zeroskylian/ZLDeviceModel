@@ -134,6 +134,7 @@ public struct ZLDeviceModel {
         case AppleWatchS7          = "Apple Watch Series 7"
         case AppleWatchS8          = "Apple Watch Series 8"
         case AppleWatchS9          = "Apple Watch Series 9"
+        case AppleWatchS10         = "Apple Watch Series 10"
         
         case AppleWatchSE          = "Apple Watch SE"
         case AppleWatchSE2         = "Apple Watch SE2"
@@ -398,6 +399,11 @@ public struct ZLDeviceModel {
             "Watch7,3"         : .AppleWatchS9,
             "Watch7,4"         : .AppleWatchS9,
             "Watch7,5"         : .AppleWatchUltra2,
+            "Watch7,8"         : .AppleWatchS10,
+            "Watch7,9"         : .AppleWatchS10,
+            "Watch7,10"        : .AppleWatchS10,
+            "Watch7,11"        : .AppleWatchS10,
+            
             
             // Apple Vision Pro
             "RealityDevice14,1": .AppleVisionPro,
