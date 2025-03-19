@@ -65,6 +65,7 @@ public struct ZLDeviceModel {
         case iPhone16Plus          = "iPhone 16 Plus"
         case iPhone16Pro           = "iPhone 16 Pro"
         case iPhone16ProMax        = "iPhone 16 Pro Max"
+//        case iPhone16e             = "iPhone 16e"
         
         case iPad1                 = "iPad 1"
         case iPad2                 = "iPad 2"
@@ -75,7 +76,8 @@ public struct ZLDeviceModel {
         case iPad7                 = "iPad 7"
         case iPad8                 = "iPad 8"
         case iPad9                 = "iPad 9"
-        case iPad10                 = "iPad 10"
+        case iPad10                = "iPad 10"
+        case iPadA16               = "iPad A16"
         
         case iPadMini              = "iPad Mini"
         case iPadMini2             = "iPad Mini 2"
@@ -329,6 +331,8 @@ public struct ZLDeviceModel {
             "iPad14,9"         : .iPadAir11Inch,
             "iPad14,10"        : .iPadAir13Inch,
             "iPad14,11"        : .iPadAir13Inch,
+            "iPad15,7"         : .iPadA16,
+            "iPad15,8"         : .iPadA16,
             "iPad16,3"         : .iPadPro11InchM4,
             "iPad16,4"         : .iPadPro11InchM4,
             "iPad16,5"         : .iPadPro13InchM4,
