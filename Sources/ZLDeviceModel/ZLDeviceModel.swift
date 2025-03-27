@@ -65,7 +65,7 @@ public struct ZLDeviceModel {
         case iPhone16Plus          = "iPhone 16 Plus"
         case iPhone16Pro           = "iPhone 16 Pro"
         case iPhone16ProMax        = "iPhone 16 Pro Max"
-//        case iPhone16e             = "iPhone 16e"
+        //        case iPhone16e             = "iPhone 16e"
         
         case iPad1                 = "iPad 1"
         case iPad2                 = "iPad 2"
@@ -151,7 +151,7 @@ public struct ZLDeviceModel {
         }
     }
     
-    public struct SystemVersion {
+    public struct SystemVersion: Comparable {
         
         public let majorVersion: Int
         
@@ -159,7 +159,43 @@ public struct ZLDeviceModel {
         
         public let patchVersion: Int
         
-        public let systemVersion : String
+        var systemVersion : String {
+            return "\(majorVersion).\(minorVersion).\(patchVersion)"
+        }
+        
+        public init(majorVersion: Int, minorVersion: Int, patchVersion: Int) {
+            self.majorVersion = majorVersion
+            self.minorVersion = minorVersion
+            self.patchVersion = patchVersion
+        }
+        
+        public init(string: String) {
+            let component = string.components(separatedBy: ".")
+            self.majorVersion = Int(component.item(at: 0)) ?? 0
+            self.minorVersion = Int(component.item(at: 1)) ?? 0
+            self.patchVersion = Int(component.item(at: 2)) ?? 0
+        }
+        
+        public static func == (lhs: SystemVersion, rhs: SystemVersion) -> Bool {
+            return lhs.majorVersion == rhs.majorVersion &&
+            lhs.minorVersion == rhs.minorVersion &&
+            lhs.patchVersion == rhs.patchVersion
+        }
+        
+        public static func < (lhs: SystemVersion, rhs: SystemVersion) -> Bool {
+            if lhs.majorVersion != rhs.majorVersion {
+                return lhs.majorVersion < rhs.majorVersion
+            }
+            if lhs.minorVersion != rhs.minorVersion {
+                return lhs.minorVersion < rhs.minorVersion
+            }
+            return lhs.patchVersion < rhs.patchVersion
+        }
+        
+        public func greaterOrEqual(to targetVersion: String) -> Bool {
+            let target = SystemVersion(string: targetVersion)
+            return self >= target
+        }
     }
     
     
@@ -435,7 +471,7 @@ public struct ZLDeviceModel {
     }
     
     private static func getSystemVersion() -> SystemVersion {
-        let processInfo = ProcessInfo().operatingSystemVersion
+        let processInfo = ProcessInfo.processInfo.operatingSystemVersion
         return SystemVersion(majorVersion: processInfo.majorVersion, minorVersion: processInfo.minorVersion, patchVersion: processInfo.patchVersion, systemVersion: UIDevice.current.systemVersion)
     }
 }
@@ -459,5 +495,21 @@ public extension ZLDeviceModel.DeviceModel {
         default:
             return false
         }
+    }
+}
+
+extension Array {
+    
+    func item(at index: Int) -> Element? {
+        guard startIndex..<endIndex ~= index else { return nil }
+        return self[index]
+    }
+}
+
+extension Int {
+    
+    init?(_ optionalString: String?) {
+        guard let optionalString, let value = Int(optionalString) else { return nil }
+        self = value
     }
 }
