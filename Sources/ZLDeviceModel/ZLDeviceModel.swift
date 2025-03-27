@@ -472,7 +472,7 @@ public struct ZLDeviceModel {
     
     private static func getSystemVersion() -> SystemVersion {
         let processInfo = ProcessInfo.processInfo.operatingSystemVersion
-        return SystemVersion(majorVersion: processInfo.majorVersion, minorVersion: processInfo.minorVersion, patchVersion: processInfo.patchVersion, systemVersion: UIDevice.current.systemVersion)
+        return SystemVersion(majorVersion: processInfo.majorVersion, minorVersion: processInfo.minorVersion, patchVersion: processInfo.patchVersion)
     }
 }
 
