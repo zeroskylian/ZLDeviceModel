@@ -17,6 +17,8 @@ class ViewController: UIViewController {
         lb.textAlignment = .center
         lb.text = ZLDeviceModel.current.deviceModel.deviceName()
         view.addSubview(lb)
+        
+        print(ZLDeviceModel.current.systemVersion.greaterThanOrEqualTo("18.4"))
     }
 }
 

@@ -192,9 +192,24 @@ public struct ZLDeviceModel {
             return lhs.patchVersion < rhs.patchVersion
         }
         
-        public func greaterOrEqual(to targetVersion: String) -> Bool {
+        public func greaterThanOrEqualTo(_ targetVersion: String) -> Bool {
             let target = SystemVersion(string: targetVersion)
             return self >= target
+        }
+        
+        public func greaterThan(_ targetVersion: String) -> Bool {
+            let target = SystemVersion(string: targetVersion)
+            return self > target
+        }
+        
+        public func lessThanOrEqualTo(_ targetVersion: String) -> Bool {
+            let target = SystemVersion(string: targetVersion)
+            return self <= target
+        }
+        
+        public func lessThan(_ targetVersion: String) -> Bool {
+            let target = SystemVersion(string: targetVersion)
+            return self < target
         }
     }
     
