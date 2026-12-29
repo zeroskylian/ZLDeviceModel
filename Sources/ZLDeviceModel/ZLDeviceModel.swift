@@ -65,7 +65,17 @@ public struct ZLDeviceModel {
         case iPhone16Plus          = "iPhone 16 Plus"
         case iPhone16Pro           = "iPhone 16 Pro"
         case iPhone16ProMax        = "iPhone 16 Pro Max"
-        //        case iPhone16e             = "iPhone 16e"
+        case iPhone16e             = "iPhone 16e"
+
+        case iPhone17              = "iPhone 17"
+        case iPhone17Pro           = "iPhone 17 Pro"
+        case iPhone17ProMax        = "iPhone 17 Pro Max"
+        case iPhoneAir             = "iPhone Air"
+        case iPhone17e             = "iPhone 17e"
+
+        case iPhone18Pro           = "iPhone 18 Pro"
+        case iPhone18ProMax        = "iPhone 18 Pro Max"
+        case iPhoneDuo             = "iPhone Duo"
         
         case iPad1                 = "iPad 1"
         case iPad2                 = "iPad 2"
@@ -85,6 +95,8 @@ public struct ZLDeviceModel {
         case iPadMini4             = "iPad Mini 4"
         case iPadMini5             = "iPad Mini 5"
         case iPadMini6             = "iPad Mini 6"
+        case iPadMiniA17Pro        = "iPad Mini A17 Pro"
+        case iPadMiniA20Pro        = "iPad Mini A20 Pro"
         
         case iPadAir               = "iPad Air"
         case iPadAir2              = "iPad Air 2"
@@ -93,6 +105,10 @@ public struct ZLDeviceModel {
         case iPadAir5              = "iPad Air 5"
         case iPadAir11Inch         = "iPad Air 11 Inch M2"
         case iPadAir13Inch         = "iPad Air 13 Inch M2"
+        case iPadAir11InchM3       = "iPad Air 11 Inch M3"
+        case iPadAir13InchM3       = "iPad Air 13 Inch M3"
+        case iPadAir11InchM4       = "iPad Air 11 Inch M4"
+        case iPadAir13InchM4       = "iPad Air 13 Inch M4"
         
         case iPadPro12Dot9Inch     = "iPad Pro 12.9 Inch"
         case iPadPro9Dot7Inch      = "iPad Pro 9.7 Inch"
@@ -109,6 +125,8 @@ public struct ZLDeviceModel {
         case iPadPro12Dot9Inch6Gen = "iPad Pro 12.9 Inch 6"
         case iPadPro11InchM4       = "iPad Pro 11 Inch M4"
         case iPadPro13InchM4       = "iPad Pro 13 Inch M4"
+        case iPadPro11InchM5       = "iPad Pro 11 Inch M5"
+        case iPadPro13InchM5       = "iPad Pro 13 Inch M5"
         
         case iPodTouch1Gen         = "iPod Touch 1"
         case iPodTouch2Gen         = "iPod Touch 2"
@@ -125,6 +143,7 @@ public struct ZLDeviceModel {
         case AppleTV4K             = "Apple TV 4K"
         case AppleTV4K2            = "Apple TV 4K 2"
         case AppleTV4K3            = "Apple TV 4K 3"
+        case AppleTV4K4            = "Apple TV 4K 4"
         
         case AppleWatch            = "Apple Watch"
         case AppleWatchS1          = "Apple Watch Series 1"
@@ -137,14 +156,20 @@ public struct ZLDeviceModel {
         case AppleWatchS8          = "Apple Watch Series 8"
         case AppleWatchS9          = "Apple Watch Series 9"
         case AppleWatchS10         = "Apple Watch Series 10"
+        case AppleWatchS11         = "Apple Watch Series 11"
+        case AppleWatchS12         = "Apple Watch Series 12"
         
         case AppleWatchSE          = "Apple Watch SE"
         case AppleWatchSE2         = "Apple Watch SE2"
+        case AppleWatchSE3         = "Apple Watch SE 3"
         
         case AppleWatchUltra       = "Apple Watch Ultra"
         case AppleWatchUltra2      = "Apple Watch Ultra 2"
+        case AppleWatchUltra3      = "Apple Watch Ultra 3"
+        case AppleWatchUltra4      = "Apple Watch Ultra 4"
         
         case AppleVisionPro        = "Apple Vision Pro"
+        case AppleVisionProM5      = "Apple Vision Pro M5"
         
         func deviceName() -> String {
             return rawValue
@@ -291,6 +316,18 @@ public struct ZLDeviceModel {
             "iPhone17,4"       : .iPhone16Plus,
             "iPhone17,1"       : .iPhone16Pro,
             "iPhone17,2"       : .iPhone16ProMax,
+            "iPhone17,5"       : .iPhone16e,
+
+            "iPhone18,3"       : .iPhone17,
+            "iPhone18,1"       : .iPhone17Pro,
+            "iPhone18,2"       : .iPhone17ProMax,
+            "iPhone18,4"       : .iPhoneAir,
+            "iPhone18,5"       : .iPhone17e,
+
+            "iPhone19,2"       : .iPhone18Pro,
+            "iPhone19,3"       : .iPhone18ProMax,
+            "iPhone19,7"       : .iPhone18ProMax,
+            "iPhone19,4"       : .iPhoneDuo,
             
             "i386"             : .simulator,
             "x86_64"           : .simulator,
@@ -382,12 +419,28 @@ public struct ZLDeviceModel {
             "iPad14,9"         : .iPadAir11Inch,
             "iPad14,10"        : .iPadAir13Inch,
             "iPad14,11"        : .iPadAir13Inch,
+            "iPad15,3"         : .iPadAir11InchM3,
+            "iPad15,4"         : .iPadAir11InchM3,
+            "iPad15,5"         : .iPadAir13InchM3,
+            "iPad15,6"         : .iPadAir13InchM3,
             "iPad15,7"         : .iPadA16,
             "iPad15,8"         : .iPadA16,
+            "iPad16,1"         : .iPadMiniA17Pro,
+            "iPad16,2"         : .iPadMiniA17Pro,
             "iPad16,3"         : .iPadPro11InchM4,
             "iPad16,4"         : .iPadPro11InchM4,
             "iPad16,5"         : .iPadPro13InchM4,
             "iPad16,6"         : .iPadPro13InchM4,
+            "iPad16,8"         : .iPadAir11InchM4,
+            "iPad16,9"         : .iPadAir11InchM4,
+            "iPad16,10"        : .iPadAir13InchM4,
+            "iPad16,11"        : .iPadAir13InchM4,
+            "iPad17,1"         : .iPadPro11InchM5,
+            "iPad17,2"         : .iPadPro11InchM5,
+            "iPad17,3"         : .iPadPro13InchM5,
+            "iPad17,4"         : .iPadPro13InchM5,
+            "iPad19,1"         : .iPadMiniA20Pro,
+            "iPad19,2"         : .iPadMiniA20Pro,
             
             
             // iPods
@@ -408,6 +461,7 @@ public struct ZLDeviceModel {
             "AppleTV6,2"       : .AppleTV4K,
             "AppleTV11,1"      : .AppleTV4K2,
             "AppleTV14,1"      : .AppleTV4K3,
+            "AppleTV18,1"      : .AppleTV4K4,
             
             // Apple Watch
             "Watch1,1"         : .AppleWatch,
@@ -458,10 +512,25 @@ public struct ZLDeviceModel {
             "Watch7,9"         : .AppleWatchS10,
             "Watch7,10"        : .AppleWatchS10,
             "Watch7,11"        : .AppleWatchS10,
+            "Watch7,12"        : .AppleWatchUltra3,
+            "Watch7,13"        : .AppleWatchSE3,
+            "Watch7,14"        : .AppleWatchSE3,
+            "Watch7,15"        : .AppleWatchSE3,
+            "Watch7,16"        : .AppleWatchSE3,
+            "Watch7,17"        : .AppleWatchS11,
+            "Watch7,18"        : .AppleWatchS11,
+            "Watch7,19"        : .AppleWatchS11,
+            "Watch7,20"        : .AppleWatchS11,
+            "Watch8,1"         : .AppleWatchUltra4,
+            "Watch8,2"         : .AppleWatchS12,
+            "Watch8,3"         : .AppleWatchS12,
+            "Watch8,4"         : .AppleWatchS12,
+            "Watch8,5"         : .AppleWatchS12,
             
             
             // Apple Vision Pro
             "RealityDevice14,1": .AppleVisionPro,
+            "RealityDevice17,1": .AppleVisionProM5,
         ]
     }()
     
@@ -501,11 +570,15 @@ public extension ZLDeviceModel.DeviceModel {
                 .iPhone13mini, .iPhone13, .iPhone13Pro, .iPhone13ProMax,
                 .iPhone14, .iPhone14Plus, .iPhone14Pro, .iPhone14ProMax,
                 .iPhone15, .iPhone15Plus, .iPhone15Pro, .iPhone15ProMax,
-                .iPhone16, .iPhone16Plus, .iPhone16Pro, .iPhone16ProMax:
+                .iPhone16, .iPhone16Plus, .iPhone16Pro, .iPhone16ProMax, .iPhone16e,
+                .iPhone17, .iPhone17Pro, .iPhone17ProMax, .iPhoneAir, .iPhone17e,
+                .iPhone18Pro, .iPhone18ProMax:
             return true
         case .iPadPro12Dot9Inch3Gen, .iPadPro12Dot9Inch4Gen, .iPadPro12Dot9Inch5Gen, .iPadPro12Dot9Inch6Gen:
             return true
         case .iPadPro11Inch, .iPadPro11Inch2, .iPadPro11Inch3, .iPadPro11Inch4:
+            return true
+        case .iPadPro11InchM4, .iPadPro13InchM4, .iPadPro11InchM5, .iPadPro13InchM5:
             return true
         default:
             return false
